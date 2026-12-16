@@ -13,7 +13,9 @@ jobs:
       security-events: write
       actions: read
       contents: read
-
+    strategy:
+      matrix:
+        language: ['csharp','java','python']
     steps:
       - name: Checkout repository
         uses: actions/checkout@v2
